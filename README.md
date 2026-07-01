@@ -1,16 +1,30 @@
-## Hi there 👋
+# 👋 Hi, I'm Arathi Thulasidharan
 
-<!--
-**arathithulasidharan/arathithulasidharan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Power BI Data Analyst
 
-Here are some ideas to get you started:
+MBA in Business Analytics with hands-on experience developing Business Intelligence dashboards using Power BI and Microsoft Excel.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+
+- Power BI
+- DAX
+- Power Query
+- Microsoft Excel
+- SQL (Basic)
+- Python (Basic)
+
+### What I Do
+
+- Build interactive Power BI dashboards
+- Develop KPI reports
+- Transform and clean business data
+- Create business intelligence solutions
+- Convert raw data into actionable insights
+
+### Portfolio
+
+Explore my Power BI Dashboard Portfolio below.
+
+📧 Email: arathithulasidharan033@gmail.com
+
+📍 Pune, Maharashtra
